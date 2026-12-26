@@ -1,4 +1,37 @@
-.txt
+# Compiled Java & build output (your .classpath outputs to build/classes)
 build/
-.war
-.class
+bin/
+target/
+*.class
+*.war
+*.ear
+
+# Ignore loose JARs, BUT keep your project's WEB-INF/lib dependencies
+*.jar
+!src/main/webapp/WEB-INF/lib/*.jar
+
+# Logs & JVM crash dumps
+*.log
+hs_err_pid*
+
+# Eclipse workspace metadata & local junk
+.metadata/
+.tmp/
+*.tmp
+*.bak
+*.swp
+*.launch
+.externalToolBuilders/
+.recommenders/
+
+# Archives & local secrets/scratch files
+*.zip
+*.rar
+UniConsult Testing.txt
+db.properties
+.env
+
+# OS-generated junk
+Thumbs.db
+Desktop.ini
+.DS_Store
